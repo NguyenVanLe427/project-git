@@ -1,0 +1,1 @@
+print("Hello ae tui là ALANG HAO AL")
